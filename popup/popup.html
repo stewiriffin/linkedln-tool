@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>LinkedIn Power Tools</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>LinkedIn Power Tools</h1>
+    
+    <div class="stats">
+      <div class="stat">
+        <span class="label">Today:</span>
+        <span class="value" id="actionsToday">0</span>
+      </div>
+      <div class="stat">
+        <span class="label">Total:</span>
+        <span class="value" id="totalActions">0</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Auto Profile Visits</h3>
+      <input type="text" id="searchUrl" placeholder="LinkedIn search URL">
+      <input type="number" id="visitCount" placeholder="# to visit" value="50">
+      <button id="startVisits">Start Visiting</button>
+    </div>
+
+    <div class="section">
+      <h3>Auto Connect</h3>
+      <textarea id="messageTemplate" placeholder="Hi {firstName}, I saw you work at {company}..."></textarea>
+      <button id="startConnect">Start Connecting</button>
+    </div>
+
+    <div class="controls">
+      <button id="stopBtn" class="danger">Stop All</button>
+    </div>
+
+    <div class="settings">
+      <label>
+        <input type="checkbox" id="enabledToggle" checked>
+        Automation Enabled
+      </label>
+      <label>
+        Daily Limit: <input type="number" id="dailyLimit" value="100" min="1" max="150">
+      </label>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
